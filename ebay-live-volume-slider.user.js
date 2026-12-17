@@ -1,10 +1,13 @@
 // ==UserScript==
 // @name         eBay Live Volume Slider
-// @version      2.6.0
+// @version      2.6.1
 // @description  Volume slider next to eBay Live's mute button, plus a play/pause button. Remembers your volume.
+// @icon         data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiMzNjM2MzYiLz48cGF0aCBkPSJNNi41IDEyLjVoNGw1LTQuNXYxNmwtNS00LjVoLTR6IiBmaWxsPSIjZjdmN2Y3Ii8+PHBhdGggZD0iTTE5IDEyLjVhNSA1IDAgMCAxIDAgN00yMiA5LjVhOS41IDkuNSAwIDAgMSAwIDEzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmN2Y3ZjciIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=
 // @match        *://*.ebay.co.uk/ebaylive/*
 // @match        *://*.ebay.com/ebaylive/*
 // @grant        none
+// @updateURL    https://github.com/AFriendlyPug/fluffy-succotash/raw/refs/heads/main/ebay-live-volume-slider.user.js
+// @downloadURL  https://github.com/AFriendlyPug/fluffy-succotash/raw/refs/heads/main/ebay-live-volume-slider.user.js
 // ==/UserScript==
 
 (function () {
