@@ -6,6 +6,8 @@
 // @match        *://*.ebay.co.uk/ebaylive/*
 // @match        *://*.ebay.com/ebaylive/*
 // @grant        none
+// @updateURL    https://github.com/AFriendlyPug/fluffy-succotash/raw/refs/heads/main/ebay-live-volume-slider.user.js
+// @downloadURL  https://github.com/AFriendlyPug/fluffy-succotash/raw/refs/heads/main/ebay-live-volume-slider.user.js
 // ==/UserScript==
 
 (function () {
