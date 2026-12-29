@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         Instagram: copy links as kkinstagram
+// @name         Instagram: copy links as oginstagram
 // @namespace    https://github.com/AFriendlyPug/fluffy-succotash
-// @version      1.0.3
-// @description  Rewrites copied Instagram post/reel links to www.kkinstagram.com and strips tracking parameters.
+// @version      1.0.4
+// @description  Rewrites copied Instagram post/reel links to www.oginstagram.com and strips tracking parameters.
 // @author       AFriendlyPug
 // @match        https://www.instagram.com/*
 // @run-at       document-start
@@ -25,7 +25,7 @@
     if (!path) return text;
     // Only img_index is kept: it says which carousel slide is linked.
     const slide = /[?&](img_index=\d+)/.exec(text)?.[1];
-    return `https://www.kkinstagram.com${path}${slide ? `?${slide}` : ''}`;
+    return `https://www.oginstagram.com${path}${slide ? `?${slide}` : ''}`;
   }
 
   // Instagram's "Copy link" button, via either clipboard method
